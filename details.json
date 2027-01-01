@@ -1,0 +1,26 @@
+{
+  "name": "Your Name",
+  "role": "QA Engineer",
+  "address": "Your City, Country",
+  "email": "you@example.com",
+  "insta": "@yourhandle",
+  "tagline": "I look for what breaks before users do.",
+  "skills": [
+    [
+      "Manual testing",
+      "Test cases, regression, smoke checks"
+    ],
+    [
+      "API testing",
+      "Status codes, payloads, auth, errors"
+    ],
+    [
+      "Bug reports",
+      "Clear steps, expected and actual results"
+    ],
+    [
+      "Tools",
+      "Postman, Jira, browser DevTools"
+    ]
+  ]
+}
